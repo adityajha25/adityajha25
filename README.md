@@ -144,7 +144,6 @@
     </tr>
   </tbody>
 </table>
-
 <br /><h1 align="left"><strong>Tech Skills</strong></h1>
 Programming Languages
 <p>
