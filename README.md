@@ -10,49 +10,61 @@
   <a href="https://github.com/adityajha25">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
+</p><h1 align="left"><strong>iOS and Mobile Apps</strong></h1><p>
+  My primary service is being a Technical Lead for Georgia Tech's iOS club. Here are projects I have helped lead:
 </p>
-<h1 align="left"><strong>Tech Skills</strong></h1>
-Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
-</p>
-Frameworks
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
-AI & Data
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-</p>
-Cloud & Tools
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
-</p>
-<br />
-<h1 align="left"><strong>Projects</strong></h1><table>
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="18%">Project</th>
+      <th width="42%">Summary</th>
+      <th width="25%">Tech Stack</th>
+      <th width="15%">Project Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top"><strong>Dressed</strong></td>
+      <td valign="top">A native iOS app for managing a digital wardrobe, importing outfits from pictures/online stores, discovering outfits, and visualizing looks on yourself.</td>
+      <td valign="top">
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
+        <img src="https://img.shields.io/badge/MetalKit-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MetalKit" />
+        <img src="https://img.shields.io/badge/VisionKit-5AC8FA?style=flat-square&amp;logo=apple&amp;logoColor=17324D" alt="VisionKit" />
+        <img src="https://img.shields.io/badge/SerpAPI-2B6CB0?style=flat-square" alt="SerpAPI" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
+        <img src="https://img.shields.io/badge/Core_ML-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Core ML" />
+      </td>
+      <td valign="top"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></td>
+    </tr>
+    <tr>
+      <td valign="top"><strong>SideQuest</strong></td>
+      <td valign="top">A travel adventure app that turns tourist attractions into interactive experiences users can explore, play, and makes travel memorable.</td>
+      <td valign="top">
+        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
+        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
+        <img src="https://img.shields.io/badge/MapKit-007AFF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MapKit" />
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
+        <img src="https://img.shields.io/badge/HealthKit-EA4D5A?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="HealthKit" />
+        <img src="https://img.shields.io/badge/ARKit-5E5CE6?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="ARKit" />
+      </td>
+      <td valign="top"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></td>
+    </tr>
+    <tr>
+      <td valign="top"><strong>BirthdayPal</strong></td>
+      <td valign="top">An iOS app for tracking birthdays, viewing upcoming celebrations through a home-screen widget, and generating personalized birthday messages.</td>
+      <td valign="top">
+        <img src="https://img.shields.io/badge/Apple_Foundation_Models-7A63FF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Apple Foundation Models" />
+        <img src="https://img.shields.io/badge/NotificationKit-FF9500?style=flat-square&amp;logo=apple&amp;logoColor=202124" alt="NotificationKit" />
+        <img src="https://img.shields.io/badge/WidgetKit-147EFB?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="WidgetKit" />
+      </td>
+      <td valign="top"><a href="https://youtu.be/eJ7s6XHZhao">Watch Demo ↗</a></td>
+    </tr>
+  </tbody>
+</table>
+<br /><h1 align="left"><strong>Projects</strong></h1>
+<p>Projects I've built at various hackathons I've competed in. I try to experiment with new technologies every time I build.</p><table>
   <thead>
     <tr>
       <th width="13%">Title</th>
@@ -131,56 +143,47 @@ Cloud & Tools
       <td valign="top"><a href="https://github.com/akshajnad/yhacks26">GitHub ↗</a></td>
     </tr>
   </tbody>
-</table><h1 align="left"><strong>iOS and Mobile Apps</strong></h1><p>
-  My primary service is being a Technical Lead for Georgia Tech's iOS club. Here are projects I have helped lead:
-</p>
-<table width="100%">
-  <thead>
-    <tr>
-      <th width="18%">Project</th>
-      <th width="42%">Summary</th>
-      <th width="25%">Tech Stack</th>
-      <th width="15%">Project Link</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top"><strong>Dressed</strong></td>
-      <td valign="top">A native iOS app for managing a digital wardrobe, importing outfits from pictures/online stores, discovering outfits, and visualizing looks on yourself.</td>
-      <td valign="top">
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
-        <img src="https://img.shields.io/badge/MetalKit-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MetalKit" />
-        <img src="https://img.shields.io/badge/VisionKit-5AC8FA?style=flat-square&amp;logo=apple&amp;logoColor=17324D" alt="VisionKit" />
-        <img src="https://img.shields.io/badge/SerpAPI-2B6CB0?style=flat-square" alt="SerpAPI" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Core_ML-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Core ML" />
-      </td>
-      <td valign="top"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></td>
-    </tr>
-    <tr>
-      <td valign="top"><strong>SideQuest</strong></td>
-      <td valign="top">A travel adventure app that turns tourist attractions into interactive experiences users can explore, play, and makes travel memorable.</td>
-      <td valign="top">
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
-        <img src="https://img.shields.io/badge/MapKit-007AFF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MapKit" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
-        <img src="https://img.shields.io/badge/HealthKit-EA4D5A?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="HealthKit" />
-        <img src="https://img.shields.io/badge/ARKit-5E5CE6?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="ARKit" />
-      </td>
-      <td valign="top"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></td>
-    </tr>
-    <tr>
-      <td valign="top"><strong>BirthdayPal</strong></td>
-      <td valign="top">An iOS app for tracking birthdays, viewing upcoming celebrations through a home-screen widget, and generating personalized birthday messages.</td>
-      <td valign="top">
-        <img src="https://img.shields.io/badge/Apple_Foundation_Models-7A63FF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Apple Foundation Models" />
-        <img src="https://img.shields.io/badge/NotificationKit-FF9500?style=flat-square&amp;logo=apple&amp;logoColor=202124" alt="NotificationKit" />
-        <img src="https://img.shields.io/badge/WidgetKit-147EFB?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="WidgetKit" />
-      </td>
-      <td valign="top"><a href="https://youtu.be/eJ7s6XHZhao">Watch Demo ↗</a></td>
-    </tr>
-  </tbody>
 </table>
+
+<br /><h1 align="left"><strong>Tech Skills</strong></h1>
+Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell" />
+</p>
+Frameworks
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+AI & Data
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+Cloud & Tools
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Apps Script" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
+</p>
+<br />
+<br />
