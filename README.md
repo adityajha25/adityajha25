@@ -24,7 +24,7 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><strong>Dressed</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>Dressed</strong></div></td>
       <td valign="top">A native iOS app for managing a digital wardrobe, importing outfits from pictures/online stores, discovering outfits, and visualizing looks on yourself.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
@@ -38,7 +38,7 @@
       <td valign="top"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>SideQuest</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>SideQuest</strong></div></td>
       <td valign="top">A travel adventure app that turns tourist attractions into interactive experiences users can explore, play, and makes travel memorable.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
@@ -52,7 +52,7 @@
       <td valign="top"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>BirthdayPal</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>BirthdayPal</strong></div></td>
       <td valign="top">An iOS app for tracking birthdays, viewing upcoming celebrations through a home-screen widget, and generating personalized birthday messages.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Apple_Foundation_Models-7A63FF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Apple Foundation Models" />
@@ -75,7 +75,7 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><strong>NYC OneRide</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>NYC OneRide</strong></div></td>
       <td valign="top"><strong>Ramp Builder Cup finalist among 60+ teams.</strong> Built an NYC route planner combining 4 rideshare services and 5 transit providers across 15,000+ bus stops and 472 MTA stations.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/OpenAI_Whisper-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI Whisper" />
@@ -85,7 +85,7 @@
       <td valign="top"><a href="https://github.com/adityajha25/ramp_project">GitHub ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>Lincoln Financial FinMate</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>Lincoln Financial FinMate</strong></div></td>
       <td valign="top"><strong>2nd place at codeLinc 2025.</strong> Built an AI-powered employee benefits advisor that reduced HR inquiries by 100+ calls per day and provided personalized advice to users.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&amp;logo=awslambda&amp;logoColor=232F3E" alt="AWS Lambda" />
@@ -98,7 +98,7 @@
       <td valign="top"><a href="https://github.com/SujayCh07/finmate-ai-benefits-advisor-sujayc">GitHub ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>Voice Atlas</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>Voice Atlas</strong></div></td>
       <td valign="top"><strong>MLH Vultr award winner at ImmerseGT.</strong> Built an AR experience for Snap Spectacles that lets users place and discover voice memories at physical locations around them.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Snap_Spectacles-FFFC00?style=flat-square&amp;logo=snapchat&amp;logoColor=000000" alt="Snap Spectacles" />
@@ -109,7 +109,7 @@
       <td valign="top"><a href="https://github.com/adityajha25/ImmerseGTAR">GitHub ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>CERBERUS</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>CERBERUS</strong></div></td>
       <td valign="top"><strong>MLH Best Use of Google Gemini winner at EnergyHack @ GT.</strong> Detected and mitigated 200+ simulated cyberattacks on electrical grid with <strong>89.7% accuracy</strong>.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" />
@@ -121,7 +121,7 @@
       <td valign="top"><a href="https://github.com/adityajha25/CERBERUS">GitHub ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>Capital One Parity</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>Capital One Parity</strong></div></td>
       <td valign="top">Analyzed <strong>1M+ IMF and World Bank data points</strong> to generate accurate international travel budgets and personalized recommendations using Capital One's Nessie API and Google Gemini.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Capital_One_Nessie_API-004977?style=flat-square" alt="Capital One Nessie API" />
@@ -132,7 +132,7 @@
       <td valign="top"><a href="https://github.com/SujayCh07/parity-financial-assistant-sujayc">GitHub ↗</a></td>
     </tr>
     <tr>
-      <td valign="top"><strong>Veritas</strong></td>
+      <td align="center" valign="middle"><div align="center"><strong>Veritas</strong></div></td>
       <td valign="top">Built an AI-powered medical billing assistant that identifies medical bill errors and deploys AI agents to file disputes on behalf of the patient.</td>
       <td valign="top">
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
