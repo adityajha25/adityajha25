@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/adityajha25">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-555555?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="Follow on GitHub" />
   </a>
 </p><h1 align="left"><strong>iOS and Mobile Apps</strong></h1><p>
   My primary service is being a Technical Lead for Georgia Tech's iOS club. Here are projects I have helped lead:
@@ -35,7 +35,7 @@
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
         <img src="https://img.shields.io/badge/Core_ML-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Core ML" />
       </td>
-      <td valign="top"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>SideQuest</strong></div></td>
@@ -49,7 +49,7 @@
         <img src="https://img.shields.io/badge/HealthKit-EA4D5A?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="HealthKit" />
         <img src="https://img.shields.io/badge/ARKit-5E5CE6?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="ARKit" />
       </td>
-      <td valign="top"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>BirthdayPal</strong></div></td>
@@ -59,7 +59,7 @@
         <img src="https://img.shields.io/badge/NotificationKit-FF9500?style=flat-square&amp;logo=apple&amp;logoColor=202124" alt="NotificationKit" />
         <img src="https://img.shields.io/badge/WidgetKit-147EFB?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="WidgetKit" />
       </td>
-      <td valign="top"><a href="https://youtu.be/eJ7s6XHZhao">Watch Demo ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://youtu.be/eJ7s6XHZhao">Watch Demo ↗</a></div></td>
     </tr>
   </tbody>
 </table>
@@ -82,7 +82,7 @@
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
       </td>
-      <td valign="top"><a href="https://github.com/adityajha25/ramp_project">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/adityajha25/ramp_project">GitHub ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>Lincoln Financial FinMate</strong></div></td>
@@ -95,7 +95,7 @@
         <img src="https://img.shields.io/badge/AWS_Textract-7A3EFF?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS Textract" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
       </td>
-      <td valign="top"><a href="https://github.com/SujayCh07/finmate-ai-benefits-advisor-sujayc">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/SujayCh07/finmate-ai-benefits-advisor-sujayc">GitHub ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>Voice Atlas</strong></div></td>
@@ -106,7 +106,7 @@
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/Vultr-007BFC?style=flat-square&amp;logo=vultr&amp;logoColor=white" alt="Vultr" />
       </td>
-      <td valign="top"><a href="https://github.com/adityajha25/ImmerseGTAR">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/adityajha25/ImmerseGTAR">GitHub ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>CERBERUS</strong></div></td>
@@ -118,7 +118,7 @@
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
       </td>
-      <td valign="top"><a href="https://github.com/adityajha25/CERBERUS">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/adityajha25/CERBERUS">GitHub ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>Capital One Parity</strong></div></td>
@@ -129,7 +129,7 @@
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
         <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
       </td>
-      <td valign="top"><a href="https://github.com/SujayCh07/parity-financial-assistant-sujayc">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/SujayCh07/parity-financial-assistant-sujayc">GitHub ↗</a></div></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><div align="center"><strong>Veritas</strong></div></td>
@@ -140,11 +140,10 @@
         <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&amp;logo=twilio&amp;logoColor=white" alt="Twilio" />
         <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&amp;logo=elevenlabs&amp;logoColor=white" alt="ElevenLabs" />
       </td>
-      <td valign="top"><a href="https://github.com/akshajnad/yhacks26">GitHub ↗</a></td>
+      <td align="center" valign="middle"><div align="center"><a href="https://github.com/akshajnad/yhacks26">GitHub ↗</a></div></td>
     </tr>
   </tbody>
-</table>
-<br /><h1 align="left"><strong>Tech Skills</strong></h1>
+</table><h1 align="left"><strong>Tech Skills</strong></h1>
 Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
