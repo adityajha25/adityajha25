@@ -143,7 +143,7 @@
       <td align="center" valign="middle"><div align="center"><a href="https://github.com/akshajnad/yhacks26">GitHub ↗</a></div></td>
     </tr>
   </tbody>
-</table><h1 align="left"><strong>Tech Skills</strong></h1>
+</table> <br /><h1 align="left"><strong>Tech Skills</strong></h1>
 Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
