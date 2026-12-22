@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://github.com/adityajha25">
-    <img src="https://img.shields.io/badge/GitHub-Follow-555555?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
   </a>
 </p><h1 align="left"><strong>iOS and Mobile Apps</strong></h1><p>
   My primary service is being a Technical Lead for Georgia Tech's iOS club. Here are projects I have helped lead:
@@ -27,13 +27,10 @@
       <td align="center" valign="middle"><div align="center"><strong>Dressed</strong></div></td>
       <td valign="top">A native iOS app for managing a digital wardrobe, importing outfits from pictures/online stores, discovering outfits, and visualizing looks on yourself.</td>
       <td valign="top">
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
         <img src="https://img.shields.io/badge/MetalKit-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MetalKit" />
         <img src="https://img.shields.io/badge/VisionKit-5AC8FA?style=flat-square&amp;logo=apple&amp;logoColor=17324D" alt="VisionKit" />
-        <img src="https://img.shields.io/badge/SerpAPI-2B6CB0?style=flat-square" alt="SerpAPI" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
         <img src="https://img.shields.io/badge/Core_ML-555555?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Core ML" />
+        <img src="https://img.shields.io/badge/SerpAPI-2B6CB0?style=flat-square" alt="SerpAPI" />
       </td>
       <td align="center" valign="middle"><div align="center"><a href="https://youtu.be/5fwbCT5WITk?t=2782">Watch Demo ↗</a></div></td>
     </tr>
@@ -41,13 +38,10 @@
       <td align="center" valign="middle"><div align="center"><strong>SideQuest</strong></div></td>
       <td valign="top">A travel adventure app that turns tourist attractions into interactive experiences users can explore, play, and makes travel memorable.</td>
       <td valign="top">
-        <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift" />
-        <img src="https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI" />
         <img src="https://img.shields.io/badge/MapKit-007AFF?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="MapKit" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
-        <img src="https://img.shields.io/badge/HealthKit-EA4D5A?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="HealthKit" />
         <img src="https://img.shields.io/badge/ARKit-5E5CE6?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="ARKit" />
+        <img src="https://img.shields.io/badge/HealthKit-EA4D5A?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="HealthKit" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=202124" alt="Firebase" />
       </td>
       <td align="center" valign="middle"><div align="center"><a href="https://youtu.be/BxNPPKbuXaU?t=1014">Watch Demo ↗</a></div></td>
     </tr>
@@ -83,7 +77,6 @@
         <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&amp;logo=amazondynamodb&amp;logoColor=white" alt="DynamoDB" />
         <img src="https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&amp;logo=amazonapigateway&amp;logoColor=white" alt="API Gateway" />
         <img src="https://img.shields.io/badge/AWS_Textract-7A3EFF?style=flat-square&amp;logo=amazonaws&amp;logoColor=white" alt="AWS Textract" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
       </td>
       <td align="center" valign="middle"><div align="center"><a href="https://devpost.com/software/finmate-gj93c8">Devpost ↗</a><br /><a href="https://github.com/SujayCh07/finmate-ai-benefits-advisor-sujayc">GitHub ↗</a></div></td>
     </tr>
@@ -106,7 +99,6 @@
         <img src="https://img.shields.io/badge/HDBSCAN-546E7A?style=flat-square" alt="HDBSCAN" />
         <img src="https://img.shields.io/badge/Random_Forest-2E7D32?style=flat-square" alt="Random Forest" />
         <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
       </td>
       <td align="center" valign="middle"><div align="center"><a href="https://devpost.com/software/cerberus-afm1zu">Devpost ↗</a><br /><a href="https://github.com/adityajha25/CERBERUS">GitHub ↗</a></div></td>
     </tr>
